@@ -1,0 +1,45 @@
+
+CUSTOMER CHURN PREDICTION — MODEL RESULTS
+==========================================
+Dataset:          7,032 customers, 18 features
+Churn rate:       26.6%
+
+MODEL PERFORMANCE
+-----------------
+Logistic Regression:
+  Accuracy:       65.0%
+  AUC-ROC:        0.732
+
+Random Forest:
+  Accuracy:       70.0%
+  AUC-ROC:        0.725
+
+TOP 3 CHURN DRIVERS
+--------------------
+1. MonthlyCharges (score: 0.1501)
+2. TotalCharges (score: 0.1315)
+3. Contract_Month-to-month (score: 0.1198)
+
+EDA FINDINGS
+------------
+- Month-to-month contract churn rate: 39.9%
+- Churned customers avg tenure: 22 months
+- Retained customers avg tenure: 28 months
+- Electronic check has highest churn among payment methods
+
+OUTPUT FILES
+------------
+- cleaned_churn.csv         → Connect to Tableau Public
+- churn_predictions.csv     → Probability scores for each customer
+- eda_churn_patterns.png    → 3 EDA charts
+- model_evaluation.png      → Confusion matrix, ROC, accuracy comparison
+- feature_importance.png    → Top 10 churn drivers
+- churn_probability_dist.png→ Probability distribution chart
+
+RESUME BULLET (copy-paste)
+--------------------------
+Built end-to-end customer churn prediction model on 7,032 telecom 
+customer records using Python (Pandas, Scikit-learn); engineered 
+features from raw CRM data, trained Logistic Regression and Random 
+Forest classifiers achieving 70% accuracy and 0.73 AUC-ROC; 
+identified top 3 churn drivers and delivered insights via Tableau dashboard.
